@@ -1,7 +1,7 @@
 replicaCount: 1
 
 image:
-  repository: ghcr.io/prathamgodkar/dotnet-devops-demo
+  repository: ghcr.io/prathamgodkar/dotnet-devops-demo-2
   tag: v1
   pullPolicy: Always
 
